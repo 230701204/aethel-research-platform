@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "48754914768",
+    "project_id": "gen-lang-client-0139759838",
+    "storage_bucket": "gen-lang-client-0139759838.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:48754914768:android:ea0d49ebe87fd5ae43f5d5",
+        "android_client_info": {
+          "package_name": "com.example.ilmi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpdpi1DleviSrI-k31fInAMvyABY_Qqj0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
